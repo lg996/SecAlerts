@@ -28,5 +28,17 @@
         "url": "https://mp.weixin.qq.com/s?__biz=MzkyNzcxNTczNA==&mid=2247488546&idx=1&sn=b2db1a8e316551714dbdab4d3ad38a14",
         "source": "BruceFeIix",
         "date_added": "2027-01-02"
+    },
+    {
+        "title": "sqlmap 2.0 发布：新增十二类非传统 SQL 检测开关，界面、盲注和自身安全全面重做",
+        "url": "https://mrxn.net/hacktools/sqlmap-v2-release-doc.html",
+        "source": "MRXN",
+        "date_added": "2027-01-02"
+    },
+    {
+        "title": "Security for AI（2027）：核心原理、典型漏洞与工程防御指南",
+        "url": "https://mrxn.net/jswz/Security_for_AI_2027.html",
+        "source": "MRXN",
+        "date_added": "2027-01-02"
     }
 ]
